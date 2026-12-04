@@ -19,6 +19,9 @@ Search by one or more of the following:
 Results are paginated. Search requests with no criteria, or with only a state,
 are not submitted.
 
+
+![National Provider Institue Lookup](docs/screenshots/npi_search.png)
+
 ## Requirements
 
 - PHP 8.3 or later
